@@ -29,6 +29,7 @@
 
 Este proyecto desarrolla un flujo de trabajo para estudiar las variaciones en los precios de los carburantes de las gasolineras españolas. El objetivo es focalizarse en una ingesta, limpieza y análisis casi a tiempo real (cada 3 horas).
 
+**Ingesta:** del 19/11/2026 al 29/11/2026
 
 ## Estructura del proyecto
 
